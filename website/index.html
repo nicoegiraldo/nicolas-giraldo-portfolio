@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicolás Giraldo — Digital Marketing & Audio Production</title>
+  <meta name="description" content="Portfolio of Nicolás Giraldo: digital marketing for music projects, founder of Nube Creative Room, music producer and audio engineer based in Bogotá.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nicolás Giraldo — Digital Marketing & Audio Production">
+  <meta property="og:description" content="Portfolio of Nicolás Giraldo: digital marketing for music projects, founder of Nube Creative Room, music producer and audio engineer based in Bogotá.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#/marketing" data-link>Nicolás Giraldo</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/marketing" data-link data-nav="marketing"><span class="num">01</span>Digital Marketing</a>
+      <a href="#/audio" data-link data-nav="audio"><span class="num">02</span>Audio Production</a>
+      <a href="#/about" data-link data-nav="about"><span class="num">03</span>About Me</a>
+      <a href="#/contact" data-link data-nav="contact"><span class="num">04</span>Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="app" tabindex="-1">
+
+    <!-- 01 DIGITAL MARKETING -->
+    <section class="view" data-view="marketing" hidden>
+      <div class="intro">
+        <p class="label" data-reveal>01 — Digital Marketing</p>
+        <h1 class="display" data-reveal>Content, branding and strategy<br>for music projects.</h1>
+      </div>
+      <div id="project-index"></div>
+    </section>
+
+    <!-- PROJECT DETAIL -->
+    <section class="view" data-view="project" hidden>
+      <div id="project-detail"></div>
+    </section>
+
+    <!-- 02 AUDIO PRODUCTION -->
+    <section class="view" data-view="audio" hidden>
+      <div class="intro">
+        <p class="label" data-reveal>02 — Audio Production</p>
+        <h1 class="display" data-reveal>Music Producer<br>&amp; Audio Engineer.</h1>
+        <p class="services" data-reveal>Music Production · Recording · Editing · Mixing · Mastering</p>
+      </div>
+      <figure class="wide-photo" data-reveal="img">
+        <img src="assets/img/audio/studio.jpg" alt="Nicolás working at a mixing console in a recording studio" loading="lazy">
+      </figure>
+      <h2 class="subhead" data-reveal>Discography</h2>
+      <div class="grid grid-3" id="discography"></div>
+      <h2 class="subhead" data-reveal>Audio for picture</h2>
+      <div class="grid grid-3" id="audiovisual"></div>
+      <h2 class="subhead" data-reveal>Interactive Audio &amp; Sound Systems</h2>
+      <div class="interactive" id="interactive"></div>
+    </section>
+
+    <!-- 03 ABOUT -->
+    <section class="view" data-view="about" hidden>
+      <div class="about">
+        <figure class="portrait" data-reveal="img">
+          <img src="assets/img/about/portrait.jpg" alt="Portrait of Nicolás Giraldo">
+        </figure>
+        <div class="about-text">
+          <p class="label" data-reveal>03 — About Me</p>
+          <h1 class="display small" data-reveal>Nicolás Esteban<br>Giraldo Avila</h1>
+          <p class="lead" data-reveal>Music professional and audio engineer from Bogotá, with a degree in Music with an emphasis on Audio Engineering Production from Universidad de los Andes and a minor in Administrative Management (Marketing and Business).</p>
+          <p data-reveal>I work between music and digital marketing: producing, recording, mixing and mastering for independent artists, and building content and social media strategies for music projects. I am the founder of Nube Creative Room.</p>
+
+          <h2 class="subhead" data-reveal>Experience</h2>
+          <ol class="cv-list" id="experience"></ol>
+
+          <h2 class="subhead" data-reveal>Education</h2>
+          <ol class="cv-list">
+            <li data-reveal><span class="cv-when">2025</span><span class="cv-what"><strong>Universidad de los Andes</strong>Music, emphasis on Audio Engineering Production · Minor in Administrative Management (Marketing and Business)</span></li>
+          </ol>
+
+          <h2 class="subhead" data-reveal>Skills</h2>
+          <ol class="cv-list skills">
+            <li data-reveal><span class="cv-when">Digital Marketing</span><span class="cv-what">Digital Marketing Strategy · Content Strategy · Artist Development · Brand Strategy · Social Media Management · Community Engagement · Digital Campaign Management · Audience Analytics</span></li>
+            <li data-reveal><span class="cv-when">Music &amp; Audio</span><span class="cv-what">Music Production · Audio Recording · Audio Editing · Mixing &amp; Mastering · Sound Design · Musical Arrangement</span></li>
+            <li data-reveal><span class="cv-when">Creative &amp; Management</span><span class="cv-what">Creative Direction · Visual Storytelling · Project Management · Workflow Optimization · Process Automation · AI-Assisted Workflows</span></li>
+          </ol>
+
+          <h2 class="subhead" data-reveal>Software</h2>
+          <ol class="cv-list skills">
+            <li data-reveal><span class="cv-when">Audio</span><span class="cv-what">Pro Tools · Logic Pro · Audacity</span></li>
+            <li data-reveal><span class="cv-when">Video editing</span><span class="cv-what">CapCut · Avid Media Composer</span></li>
+            <li data-reveal><span class="cv-when">Design</span><span class="cv-what">Canva · Figma</span></li>
+            <li data-reveal><span class="cv-when">AI</span><span class="cv-what">Claude · ChatGPT</span></li>
+          </ol>
+
+          <h2 class="subhead" data-reveal>Languages</h2>
+          <p data-reveal>Spanish (native) · English (C1) · Italian (C1) · French (B1)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 CONTACT -->
+    <section class="view" data-view="contact" hidden>
+      <div class="intro">
+        <p class="label" data-reveal>04 — Contact</p>
+        <h1 class="display" data-reveal>Let’s talk.</h1>
+      </div>
+      <ul class="contact-list">
+        <li data-reveal><span class="label">Email</span><a class="text-link big" href="mailto:nicoegiraldo@gmail.com">nicoegiraldo@gmail.com</a></li>
+        <li data-reveal><span class="label">Phone / WhatsApp</span><a class="text-link big" href="https://wa.me/573123261731" target="_blank" rel="noopener">+57 312 326 1731</a></li>
+        <li data-reveal><span class="label">LinkedIn</span><a class="text-link big" href="https://www.linkedin.com/in/nicolasgiraldomusic" target="_blank" rel="noopener">in/nicolasgiraldomusic</a></li>
+        <li data-reveal><span class="label">Instagram</span><a class="text-link big" href="https://www.instagram.com/nicogiraldoav/" target="_blank" rel="noopener">@nicogiraldoav</a></li>
+      </ul>
+      <p class="location" data-reveal>Bogotá, Colombia</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Nicolás Giraldo</span>
+    <span>Bogotá, Colombia</span>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lb-close" aria-label="Close">Close</button>
+    <button class="lb-prev" aria-label="Previous image">←</button>
+    <figure class="lb-figure"><img alt=""><figcaption></figcaption></figure>
+    <button class="lb-next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="data.js?v=9"></script>
+  <script src="main.js?v=9"></script>
+</body>
+</html>
