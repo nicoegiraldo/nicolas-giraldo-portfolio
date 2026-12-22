@@ -146,6 +146,16 @@ window.AUDIOVISUAL = [
     href: 'https://youtu.be/1tCSZNDqsDM', platform: 'YouTube' }
 ];
 
+// Closing block of the audio page.
+window.INTERACTIVE = [
+  { name: 'FinalHaunted', kind: 'Interactive Audio Programming · Unity & C#',
+    text: 'Academic project developed in collaboration with a professor. A C# script plays the footsteps and the sound cues for each location, and changes the mix when the player enters or leaves the bathroom.',
+    image: { src: IMG + 'interactive/finalhaunted.jpg', alt: 'FinalHaunted project open in the Unity editor' } },
+  { name: 'Environmental Audio System', kind: 'Interactive Audio Programming · Unity & C#',
+    text: 'An AudioMixer with a separate ambience for each area of the level. I wrote the C# audio script that changes the mix as the player moves from one area to another.',
+    image: { src: IMG + 'interactive/environmental-audio.jpg', alt: 'Unity editor with the AudioMixer groups, snapshots, and the Lowpass and Chorus effects' } }
+];
+
 window.EXPERIENCE = [
   { when: '2026 —', org: 'Nube Creative Room', role: 'Founder · Project Manager & Marketing' },
   { when: '2026', org: 'Mercor', role: 'AI Music & Audio Specialist' },

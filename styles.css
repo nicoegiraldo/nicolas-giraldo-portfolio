@@ -355,3 +355,12 @@ a:hover .more .line, .more:hover .line { width: 72px; }
 /* Skills & software rows: wider label column */
 .cv-list.skills li { grid-template-columns: 170px 1fr; }
 @media (max-width: 860px) { .cv-list.skills li { grid-template-columns: 1fr; } }
+
+/* Interactive audio: closing block of the audio page */
+.interactive { display: grid; gap: clamp(72px, 9vw, 120px); }
+.system { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.system h3 { font-weight: 600; letter-spacing: -.04em; font-size: clamp(28px, 3vw, 42px); line-height: 1.05; margin: 0 0 18px; }
+.system .label { margin-bottom: 14px; }
+.system .g { margin: 0; cursor: zoom-in; }
+.system .g img { width: 100%; height: auto; }
+@media (max-width: 860px) { .system { grid-template-columns: minmax(0, 1fr); } }

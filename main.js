@@ -43,7 +43,7 @@
     if (idx < 0) return false;
     const p = PROJECTS[idx];
     const next = PROJECTS[(idx + 1) % PROJECTS.length];
-    lightboxGroups = {};
+    lightboxGroups = { interactive: lightboxGroups.interactive };
 
     let html = `
       <a class="back" href="#/marketing">← Digital Marketing</a>
@@ -154,6 +154,21 @@
     $('#discography').innerHTML = DISCOGRAPHY.map(audioItem).join('');
     $('#audiovisual').innerHTML = AUDIOVISUAL.map((a, i) => audioItem({ ...a, platform: a.platform }, i))
       .join('').replace(/Listen on (Vimeo|YouTube)/g, 'Watch on $1');
+  }
+
+  function renderInteractive() {
+    lightboxGroups.interactive = INTERACTIVE.map(p => p.image);
+    $('#interactive').innerHTML = INTERACTIVE.map((p, i) => `
+      <article class="system">
+        <div>
+          <p class="label" data-reveal>${esc(p.kind)}</p>
+          <h3 data-reveal>${esc(p.name)}</h3>
+          <p data-reveal>${esc(p.text)}</p>
+        </div>
+        <figure class="g" data-reveal data-group="interactive" data-index="${i}">
+          <img src="${p.image.src}" alt="${esc(p.image.alt)}" loading="lazy">
+        </figure>
+      </article>`).join('');
   }
 
   function renderExperience() {
@@ -334,6 +349,7 @@
   /* ---------- Init ---------- */
   renderIndex();
   renderAudio();
+  renderInteractive();
   renderExperience();
   window.addEventListener('hashchange', go);
   if (!location.hash) history.replaceState(null, '', '#/marketing');
